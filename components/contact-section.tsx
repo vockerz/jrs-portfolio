@@ -10,7 +10,7 @@ export default function ContactSection() {
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
           <a
-            href="mailto:raphsamniego19@gmail.com"
+            href="mailto:raphsamaniego19@gmail.com"
             className="px-8 py-3 bg-primary text-primary-foreground rounded-lg font-medium hover:opacity-90 hover:shadow-lg hover:scale-105 transition-all duration-200"
           >
             Send me an email

@@ -34,7 +34,7 @@ export default function Navbar() {
     { icon: FileText, href: "https://drive.google.com/file/d/1Lv4d1eLIiaTdzsHeYXo9dHXhj_7qKy8O/view?usp=sharing", label: "Resume" },
     { icon: Github, href: "https://github.com/vockerz", label: "GitHub" },
     { icon: Linkedin, href: "https://www.linkedin.com/in/john-raphael-samaniego-8b7390371/", label: "LinkedIn" },
-    { icon: Mail, href: "mailto:raphsamniego19@gmail.com", label: "Gmail" },
+    { icon: Mail, href: "mailto:raphsamaniego19@gmail.com", label: "Gmail" },
   ]
 
   return (
