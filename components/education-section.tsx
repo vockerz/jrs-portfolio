@@ -3,11 +3,11 @@ export default function EducationSection() {
     <section className="pt-1 pb-16 border-b border-muted">
       <h2 className="text-3xl sm:text-4xl font-bold mb-12 text-center">Education</h2>
       <div className="flex gap-6 sm:gap-8 justify-center">
-        <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+        <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden flex items-center justify-center flex-shrink-0">
           <img
             src="/ub-logo.png"
             alt="University of Batangas Logo"
-            className="w-8 h-8 sm:w-10 sm:h-10 object-contain"
+            className="w-full h-full object-cover"
           />
         </div>
         <div className="text-center max-w-md">

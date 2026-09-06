@@ -51,9 +51,9 @@ export default function HeroSection() {
           <div className="relative">
             <div className="w-64 h-64 sm:w-72 sm:h-72 rounded-2xl overflow-hidden border-2 border-primary/20 transition-all duration-300 hover:border-primary/50 hover:shadow-lg">
               <img
-                src="/professional-developer-portrait.jpg"
-                alt="Alex's profile photo"
-                className="w-full h-full object-cover"
+                src="/raph-new-pfp.png"
+                alt="Raph's profile photo"
+                className="w-full h-full object-cover scale-[1.5] origin-center"
               />
             </div>
             <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-primary/10 rounded-2xl -z-10" />

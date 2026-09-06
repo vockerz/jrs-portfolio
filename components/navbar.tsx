@@ -38,7 +38,7 @@ export default function Navbar() {
   ]
 
   return (
-    <nav className="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 bg-background/95 backdrop-blur-md border border-border rounded-full px-6 py-4 shadow-lg">
+    <nav className="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 bg-card/95 backdrop-blur-md border border-border rounded-full px-6 py-4 shadow-lg">
       <div className="flex items-center gap-4">
         {navLinks.map(({ icon: Icon, href, label }) => (
           <Tooltip key={label}>

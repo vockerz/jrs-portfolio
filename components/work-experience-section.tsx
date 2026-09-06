@@ -24,9 +24,9 @@ export default function WorkExperienceSection() {
       <div className="space-y-8">
         {experiences.map((exp, idx) => (
           <div key={idx} className="flex flex-col items-center gap-4 text-center">
-            <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-muted flex items-center justify-center flex-shrink-0">
+            <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden flex items-center justify-center flex-shrink-0">
               {exp.icon.startsWith('/') ? (
-                <img src={exp.icon} alt={exp.company} className="w-8 h-8 sm:w-10 sm:h-10 object-contain" />
+                <img src={exp.icon} alt={exp.company} className="w-full h-full object-cover" />
               ) : (
                 <span className="text-muted-foreground font-bold">{exp.icon}</span>
               )}

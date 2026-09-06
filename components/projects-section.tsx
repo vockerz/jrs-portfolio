@@ -38,7 +38,7 @@ export default function ProjectsSection() {
             href={project.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="block border border-muted rounded-lg overflow-hidden hover:border-primary/50 hover:shadow-lg hover:-translate-y-2 active:scale-95 transition-all duration-200 flex flex-col h-full"
+            className="block bg-card text-card-foreground border border-border rounded-lg overflow-hidden hover:border-primary/50 hover:shadow-lg hover:-translate-y-2 active:scale-95 transition-all duration-200 flex flex-col h-full"
           >
             {/* Project Image */}
             <div className="relative w-full h-48 overflow-hidden bg-muted">
